@@ -1,0 +1,18 @@
+{
+  "name": "Loftally",
+  "short_name": "Loftally",
+  "description": "A household plan for two people: pay, bills, and what you own.",
+  "start_url": "/loftally/",
+  "scope": "/loftally/",
+  "display": "standalone",
+  "background_color": "#FFF7F1",
+  "theme_color": "#4A2378",
+  "icons": [
+    {
+      "src": "/loftally/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
